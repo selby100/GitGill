@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="680" viewBox="0 0 1600 680">
+  <defs>
+    <style>
+      .title { font: 700 30px Arial, sans-serif; fill: #172033; }
+      .subtitle { font: 16px Arial, sans-serif; fill: #475467; }
+      .label { font: 700 17px Arial, sans-serif; fill: #344054; }
+      .commit-title { font: 700 17px Arial, sans-serif; fill: #172033; }
+      .detail { font: 15px Arial, sans-serif; fill: #475467; }
+      .file { font: 700 16px Arial, sans-serif; fill: #172033; }
+      .box { fill: #ffffff; stroke: #98a2b3; stroke-width: 2; }
+      .commit { fill: #eaf2ff; stroke: #4267a9; stroke-width: 2; }
+      .file-event { fill: #effaf3; stroke: #38845a; stroke-width: 2; }
+      .working { fill: #fff4e5; stroke: #b87322; stroke-width: 2; }
+      .arrow { fill: none; stroke: #475467; stroke-width: 3; marker-end: url(#arrowhead); }
+      .rule { stroke: #d0d5dd; stroke-width: 1; }
+    </style>
+    <marker id="arrowhead" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#475467"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="680" fill="#ffffff"/>
+  <text x="60" y="52" class="title">Git History by File</text>
+  <text x="60" y="82" class="subtitle">Current branch: master · solid arrows show commit order; file rows show which commits affected each file.</text>
+
+  <text x="60" y="137" class="label">Commit timeline</text>
+  <rect x="330" y="105" width="300" height="76" rx="12" class="commit"/>
+  <text x="350" y="137" class="commit-title">405d8c2 · Dec 4, 2026</text>
+  <text x="350" y="162" class="detail">some comment</text>
+  <rect x="730" y="105" width="300" height="76" rx="12" class="commit"/>
+  <text x="750" y="137" class="commit-title">646eabe · Dec 4, 2026</text>
+  <text x="750" y="162" class="detail">new files added</text>
+  <rect x="1130" y="105" width="300" height="76" rx="12" class="commit"/>
+  <text x="1150" y="137" class="commit-title">196a821 · Dec 5, 2026</text>
+  <text x="1150" y="162" class="detail">great!</text>
+  <path d="M630 143 H718" class="arrow"/>
+  <path d="M1030 143 H1118" class="arrow"/>
+
+  <line x1="60" y1="205" x2="1540" y2="205" class="rule"/>
+  <text x="60" y="242" class="label">File</text>
+  <text x="330" y="242" class="label">Commit affecting the file</text>
+  <text x="1110" y="242" class="label">Later changes</text>
+
+  <rect x="60" y="260" width="220" height="58" rx="10" class="box"/>
+  <text x="80" y="295" class="file">readme.md</text>
+  <rect x="330" y="260" width="300" height="58" rx="10" class="file-event"/>
+  <text x="350" y="284" class="commit-title">Added in 405d8c2</text>
+  <text x="350" y="305" class="detail">Dec 4 · some comment</text>
+
+  <rect x="60" y="340" width="220" height="58" rx="10" class="box"/>
+  <text x="80" y="375" class="file">new-file1.md</text>
+  <rect x="730" y="340" width="300" height="58" rx="10" class="file-event"/>
+  <text x="750" y="364" class="commit-title">Added in 646eabe</text>
+  <text x="750" y="385" class="detail">Dec 4 · new files added</text>
+
+  <rect x="60" y="420" width="220" height="58" rx="10" class="box"/>
+  <text x="80" y="455" class="file">new-file2.md</text>
+  <rect x="730" y="420" width="300" height="58" rx="10" class="file-event"/>
+  <text x="750" y="444" class="commit-title">Added in 646eabe</text>
+  <text x="750" y="465" class="detail">Dec 4 · new files added</text>
+
+  <rect x="60" y="500" width="220" height="58" rx="10" class="box"/>
+  <text x="80" y="535" class="file">new-file3.md</text>
+  <rect x="730" y="500" width="300" height="58" rx="10" class="file-event"/>
+  <text x="750" y="524" class="commit-title">Added in 646eabe</text>
+  <text x="750" y="545" class="detail">Dec 4 · new files added</text>
+  <rect x="1110" y="500" width="240" height="58" rx="10" class="file-event"/>
+  <text x="1130" y="524" class="commit-title">Modified in 196a821</text>
+  <text x="1130" y="545" class="detail">Dec 5 · great!</text>
+  <rect x="1370" y="500" width="190" height="58" rx="10" class="working"/>
+  <text x="1386" y="524" class="commit-title">Uncommitted</text>
+  <text x="1386" y="545" class="detail">working tree edit</text>
+  <path d="M1030 529 H1098" class="arrow"/>
+  <path d="M1350 529 H1358" class="arrow"/>
+
+  <text x="60" y="625" class="subtitle">architectural-diagram.svg is untracked and has no committed Git history.</text>
+</svg>
